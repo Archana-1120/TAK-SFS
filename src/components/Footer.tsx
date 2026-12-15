@@ -104,24 +104,6 @@ const Footer = () => {
                   Corporate Management
                 </button>
               </li>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => jumpTo("audit")}
-                  className="hover:text-[#EAB85E] transition-colors text-left"
-                >
-                  Internal Audit
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => jumpTo("score")}
-                  className="hover:text-[#EAB85E] transition-colors text-left"
-                >
-                  TAK Score
-                </button>
-              </li>
             </ul>
           </div>
 
@@ -130,14 +112,6 @@ const Footer = () => {
               Solutions
             </h4>
             <ul className="space-y-2 text-sm text-stone-300">
-              <li>
-                <Link
-                  to="/fbo"
-                  className="hover:text-[#EAB85E] transition-colors"
-                >
-                  Food Business Operators
-                </Link>
-              </li>
               <li>
                 <button
                   type="button"
@@ -180,15 +154,6 @@ const Footer = () => {
               Resources
             </h4>
             <ul className="space-y-2 text-sm text-stone-300">
-              <li>
-                <button
-                  type="button"
-                  onClick={() => jumpTo("faq")}
-                  className="hover:text-[#EAB85E] transition-colors text-left"
-                >
-                  FAQs
-                </button>
-              </li>
               <li>
                 <Link
                   to="/privacy-policy"
@@ -259,23 +224,6 @@ const Footer = () => {
           <div>
             © {new Date().getFullYear()} TAK SFS Private Limited. All rights
             reserved.
-          </div>
-          <div className="flex flex-wrap items-center gap-5">
-            <Link
-              to="/privacy-policy"
-              className="hover:text-white transition-colors"
-            >
-              Privacy Policy
-            </Link>
-            <Link
-              to="/termscondition"
-              className="hover:text-white transition-colors"
-            >
-              Terms &amp; Conditions
-            </Link>
-            <Link to="/refund" className="hover:text-white transition-colors">
-              Refund Policy
-            </Link>
           </div>
         </div>
       </div>
