@@ -553,45 +553,45 @@ export const WHY_CHOOSE_PILLARS = [
   },
 ];
 
-// export const FAQS = [
-//   {
-//     q: "What is TAK Assure?",
-//     a: "TAK Assure is a digital food safety and compliance management platform designed to help food businesses organize regulatory documents, monitor compliance activities, maintain digital records and manage food safety operations.",
-//   },
-//   {
-//     q: "Who can use TAK Assure?",
-//     a: "TAK Assure supports Food Business Operators (FBOs), corporate and franchise management teams, internal auditors and TAK administrators.",
-//   },
-//   {
-//     q: "Is TAK Assure available on the web?",
-//     a: "Yes. TAK Assure is primarily a web-based platform for centralized business and compliance management, alongside its secondary companion mobile application.",
-//   },
-//   {
-//     q: "Can I manage multiple branches using TAK Assure?",
-//     a: "Yes. The corporate management module enables authorized corporate users to oversee multiple branches and monitor their documents, QC activities and log sheets.",
-//   },
-//   {
-//     q: "What is TAK Safe?",
-//     a: "TAK Safe is the digital document storage feature within TAK Assure. It allows businesses to organize and manage important food safety and compliance documents.",
-//   },
-//   {
-//     q: "Can TAK Assure track document expiry dates?",
-//     a: "Yes. The platform supports document validity monitoring and expiry alerts to help businesses keep track of upcoming renewals.",
-//   },
-//   {
-//     q: "What is TAK Score?",
-//     a: "TAK Score is a proprietary compliance reliability indicator that provides an analytical view of a business's compliance readiness based on relevant documentation and compliance practices. It is not an official government certification or FSSAI rating.",
-//   },
-//   {
-//     q: "Can internal audits be conducted through TAK Assure?",
-//     a: "Yes. The Internal Audit module supports structured audits, submission of observations and non-compliances, and corrective action management.",
-//   },
-//   {
-//     q: "Can I request food safety services through TAK Assure?",
-//     a: "Yes. Businesses can submit service requests for available TAK services, including licensing assistance, testing, audit support, training and consultancy.",
-//   },
-//   {
-//     q: "Does TAK Assure replace FSSAI inspections or approvals?",
-//     a: "No. TAK Assure is an independent compliance management and support platform. It does not replace statutory obligations, government inspections, approvals or regulatory decisions.",
-//   },
-// ];
+export const FAQS = [
+  {
+    q: "What is TAK Assure?",
+    a: "TAK Assure is a digital food safety and compliance management platform designed to help food businesses organize regulatory documents, monitor compliance activities, maintain digital records and manage food safety operations.",
+  },
+  {
+    q: "Who can use TAK Assure?",
+    a: "TAK Assure supports Food Business Operators (FBOs), corporate and franchise management teams, internal auditors and TAK administrators.",
+  },
+  {
+    q: "Is TAK Assure available on the web?",
+    a: "Yes. TAK Assure is primarily a web-based platform for centralized business and compliance management, alongside its secondary companion mobile application.",
+  },
+  {
+    q: "Can I manage multiple branches using TAK Assure?",
+    a: "Yes. The corporate management module enables authorized corporate users to oversee multiple branches and monitor their documents, QC activities and log sheets.",
+  },
+  {
+    q: "What is TAK Safe?",
+    a: "TAK Safe is the digital document storage feature within TAK Assure. It allows businesses to organize and manage important food safety and compliance documents.",
+  },
+  {
+    q: "Can TAK Assure track document expiry dates?",
+    a: "Yes. The platform supports document validity monitoring and expiry alerts to help businesses keep track of upcoming renewals.",
+  },
+  {
+    q: "What is TAK Score?",
+    a: "TAK Score is a proprietary compliance reliability indicator that provides an analytical view of a business's compliance readiness based on relevant documentation and compliance practices. It is not an official government certification or FSSAI rating.",
+  },
+  {
+    q: "Can internal audits be conducted through TAK Assure?",
+    a: "Yes. The Internal Audit module supports structured audits, submission of observations and non-compliances, and corrective action management.",
+  },
+  {
+    q: "Can I request food safety services through TAK Assure?",
+    a: "Yes. Businesses can submit service requests for available TAK services, including licensing assistance, testing, audit support, training and consultancy.",
+  },
+  {
+    q: "Does TAK Assure replace FSSAI inspections or approvals?",
+    a: "No. TAK Assure is an independent compliance management and support platform. It does not replace statutory obligations, government inspections, approvals or regulatory decisions.",
+  },
+];
