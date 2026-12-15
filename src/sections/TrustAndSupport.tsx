@@ -1,8 +1,17 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
-import { ArrowRight, ChevronDown, HelpCircle } from "lucide-react";
-import { SectionHeader } from "@/components/SectionHeader";
-import { FAQS, WHY_CHOOSE_PILLARS } from "@/data/homeContent";
+import { useRef } from "react";
+import {
+  Bell,
+  CalendarCheck,
+  Crown,
+  FileCheck2,
+  Layers,
+  Monitor,
+  PenLine,
+  Printer,
+  Search,
+  Smartphone,
+  TrendingUp,
+} from "lucide-react";
 
 const whyChooseItems = [
   {
@@ -192,78 +201,73 @@ const TrustAndSupport = () => {
           </div>
         </div>
 
-        {/* WHAT'S NEW (Below Why Choose — No Left Image) */}
         {/* WHAT'S NEW (Below Why Choose — With Left Illustration) */}
         <div className="rounded-3xl bg-gradient-to-br from-[#fcf7f2] via-[#fffdfb] to-[#fcf5ea] border border-[#efe2d3] p-6 sm:p-10 lg:p-12 shadow-sm">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            {/* LEFT: Clean Text Only */}
-            <div className="lg:col-span-4 text-center lg:text-left">
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-                {/* LEFT: Text + Illustration */}
-                <div className="lg:col-span-5 text-center lg:text-left">
-                  <span className="inline-block px-4 py-1 rounded-full bg-[#fbe7c6] text-[#7a111b] font-bold italic text-sm mb-4">
-                    What&rsquo;s New
-                  </span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            {/* LEFT: Text + Illustration */}
+            <div className="lg:col-span-5 text-center lg:text-left">
+              <span className="inline-block px-4 py-1 rounded-full bg-[#fbe7c6] text-[#7a111b] font-bold italic text-sm mb-4">
+                What&rsquo;s New
+              </span>
 
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#23191d] leading-[1.15] tracking-tight">
-                    Explore the{" "}
-                    <span className="block text-[#8b111d]">Latest Updates</span>
-                  </h2>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#23191d] leading-[1.15] tracking-tight">
+                Explore the{" "}
+                <span className="block text-[#8b111d]">Latest Updates</span>
+              </h2>
 
-                  <p className="mt-4 text-sm sm:text-base text-[#524648] leading-relaxed max-w-sm mx-auto lg:mx-0">
-                    <p className="mt-4 text-sm sm:text-base text-[#524648] leading-relaxed max-w-md mx-auto lg:mx-0">
-                      New features and improvements to make your compliance and
-                      operations simpler, faster and smarter.
-                    </p>
+              <p className="mt-4 text-sm sm:text-base text-[#524648] leading-relaxed max-w-md mx-auto lg:mx-0">
+                New features and improvements to make your compliance and
+                operations simpler, faster and smarter.
+              </p>
 
-                    <div className="mt-6 rounded-2xl overflow-hidden border border-[#efe2d3]/80 shadow-sm bg-[#fcf8f3] max-w-md mx-auto lg:mx-0">
-                      <img
-                        src="/heroimages/whats-new-illustration.png"
-                        alt="Latest Updates Preview — Autofill Complete, Expiry Alert, Audit Verified"
-                        className="w-full h-auto object-contain"
-                      />
-                    </div>
-                </div>
-
-                {/* RIGHT: 2-Column Card Grid + Full-Width 7th Card */}
-                <div className="lg:col-span-8">
-                  <div className="lg:col-span-7">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      {whatsNewItems.map((card) => {
-                        const CardIcon = card.icon;
-                        return (
-                          <div
-                            key={card.title}
-                            className={`flex items-start gap-4 bg-white rounded-2xl border border-[#efe5dc] p-4 sm:p-5 shadow-2xs hover:shadow-md transition-all ${card.fullWidth ? "sm:col-span-2" : ""
-                              }`}
-                          >
-                            <div
-                              className={`w-12 h-12 rounded-xl ${card.iconBg} flex items-center justify-center shrink-0`}
-                            >
-                              <CardIcon
-                                className={`w-5 h-5 ${card.iconColor}`}
-                                strokeWidth={1.9}
-                              />
-                            </div>
-
-                            <div>
-                              <h3 className="text-base font-bold text-[#6f000a] leading-snug">
-                                {card.title}
-                              </h3>
-                              <p className="text-xs sm:text-sm text-[#5c4f51] leading-relaxed mt-1">
-                                {card.description}
-                              </p>
-                            </div>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  </div>
-                </div>
+              <div className="mt-6 rounded-2xl overflow-hidden border border-[#efe2d3]/80 shadow-sm bg-[#fcf8f3] max-w-md mx-auto lg:mx-0">
+                <img
+                  src="/heroimages/whats-new-illustration.png"
+                  alt="Latest Updates Preview — Autofill Complete, Expiry Alert, Audit Verified"
+                  className="w-full h-auto object-contain"
+                />
               </div>
             </div>
-          </section>
-          );
+
+            {/* RIGHT: 2-Column Card Grid + Full-Width 7th Card */}
+            <div className="lg:col-span-7">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {whatsNewItems.map((card) => {
+                  const CardIcon = card.icon;
+                  return (
+                    <div
+                      key={card.title}
+                      className={`flex items-start gap-4 bg-white rounded-2xl border border-[#efe5dc] p-4 sm:p-5 shadow-2xs hover:shadow-md transition-all ${
+                        card.fullWidth ? "sm:col-span-2" : ""
+                      }`}
+                    >
+                      <div
+                        className={`w-12 h-12 rounded-xl ${card.iconBg} flex items-center justify-center shrink-0`}
+                      >
+                        <CardIcon
+                          className={`w-5 h-5 ${card.iconColor}`}
+                          strokeWidth={1.9}
+                        />
+                      </div>
+
+                      <div>
+                        <h3 className="text-base font-bold text-[#6f000a] leading-snug">
+                          {card.title}
+                        </h3>
+                        <p className="text-xs sm:text-sm text-[#5c4f51] leading-relaxed mt-1">
+                          {card.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 };
 
-          export default TrustAndSupport;
+export default TrustAndSupport;
