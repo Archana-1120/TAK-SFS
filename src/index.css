@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 348 9% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 348 9% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 348 9% 12%;
+    --primary: 354 83% 30%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 45% 94%;
+    --secondary-foreground: 348 9% 12%;
+    --muted: 36 45% 94%;
+    --muted-foreground: 348 7% 38%;
+    --accent: 39 60% 56%;
+    --accent-foreground: 348 9% 12%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 36 28% 89%;
+    --input: 36 28% 89%;
+    --ring: 354 83% 30%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased overflow-x-hidden;
+    font-family:
+      "Inter",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family:
+      "Poppins",
+      "Inter",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+}
+
+@layer utilities {
+  .bg-cream-wave {
+    background: linear-gradient(135deg, #fbf7f2 0%, #f8eeee 52%, #fbf7f2 100%);
+  }
+
+  .bg-tak-maroon-gradient {
+    background: linear-gradient(160deg, #2e0606 0%, #5e0c0c 55%, #8a1414 130%);
+  }
+
+  .bg-cta-maroon {
+    background: linear-gradient(120deg, #5e0c0c 0%, #8a1414 100%);
+  }
+
+  .animate-float-slow {
+    animation: takFloat 5.5s ease-in-out infinite;
+  }
+
+  .animate-float-subtle {
+    animation: takFloat 6s ease-in-out infinite 0.8s;
+  }
+
+  .animate-fade-up {
+    animation: takFadeUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .animate-marquee-x {
+    animation: marqueeScroll 32s linear infinite;
+  }
+
+  .marquee-wrap:hover .animate-marquee-x {
+    animation-play-state: paused;
+  }
+
+  .animate-pulse-ring {
+    animation: pulseRing 2.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  }
+
+  .card-corporate {
+    transition:
+      transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 260ms ease;
+  }
+
+  .card-corporate:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 46px -22px rgba(94, 12, 12, 0.28);
+    border-color: #e6caca;
+  }
+}
+
+@keyframes takFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes takFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fcf9f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dfd0ba;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8d0d19;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

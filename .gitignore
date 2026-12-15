@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local & environment files
+*.local
+.env
+.env.*
+
+# Large archive (exceeds GitHub 100 MB limit)
+website.zip
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
